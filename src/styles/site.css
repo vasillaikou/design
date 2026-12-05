@@ -846,7 +846,8 @@ a {
   }
 }
 
-@media (max-width: 767px) and (orientation: portrait) {
+@media (max-width: 767px) and (orientation: portrait),
+       (max-width: 960px) and (orientation: landscape) {
   .works-list {
     --work-width: 54vw;
   }
