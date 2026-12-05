@@ -1,0 +1,65 @@
+---
+import ProjectImage from '../components/ProjectImage.astro';
+import type { CollectionEntry } from 'astro:content';
+import Site from '../layouts/Site.astro';
+import { getProjects, projectPath } from '../projects';
+
+interface Props {
+  project: CollectionEntry<'projects'>;
+  previous?: CollectionEntry<'projects'>;
+  next?: CollectionEntry<'projects'>;
+}
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project, index) => ({
+    params: { project: project.id },
+    props: { project, previous: projects[index - 1], next: projects[index + 1] },
+  }));
+}
+
+const { project, previous, next } = Astro.props;
+const { data } = project;
+const galleryRows: { column?: string; items: typeof data.gallery }[] = [];
+for (const item of data.gallery) {
+  const previousRow = galleryRows.at(-1);
+  if (item.column && previousRow?.column === item.column) {
+    previousRow.items.push(item);
+  } else {
+    galleryRows.push({ column: item.column, items: [item] });
+  }
+}
+---
+<Site title={data.pageTitle} description={data.paragraphs[0]} socialImage={data.preview}>
+  <main class="project-container">
+    <div class="project-header-grid">
+      <div class="project-meta">
+        <h1 class="project-main-title blur-reveal" lang={data.titleLanguage}>{data.title}</h1>
+        <div class="meta-group">
+          <span class="meta-label">Тип проекта</span>
+          <span class="meta-value">{data.kind}</span>
+        </div>
+        <div class="meta-group">
+          <span class="meta-label">Дата</span>
+          <span class="meta-value">{data.date}</span>
+        </div>
+      </div>
+      <div class="project-description">
+        <div class="desc-block">
+          {data.paragraphs.map(paragraph => <p>{paragraph}</p>)}
+        </div>
+      </div>
+    </div>
+    <section class="project-gallery">
+      {galleryRows.map(({ column, items }, index) => column ? (
+        <div class="gallery-column">
+          {items.map(item => <ProjectImage item={item} />)}
+        </div>
+      ) : <ProjectImage item={items[0]} priority={index === 0} />)}
+    </section>
+    <nav class="project-navigation" aria-label="Навигация по проектам">
+      {previous && <a href={projectPath(previous.id)} class="project-navigation-link">← Предыдущий проект</a>}
+      {next && <a href={projectPath(next.id)} class="project-navigation-link">Следующий проект →</a>}
+    </nav>
+  </main>
+</Site>

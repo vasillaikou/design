@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Портфолио Василия Лайкова. Книжный дизайн, обложки, айдентика и инфографика."
+    />
+    <meta name="theme-color" content="#000000" />
+    <title>LAI KOU — Graphic Designer</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="LAI KOU — Graphic Designer" />
+    <meta
+      property="og:description"
+      content="Портфолио Василия Лайкова. Книжный дизайн, обложки, айдентика и инфографика."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- Навигация -->
+    <header class="navbar">
+      <a href="./index.html" class="logo">LAIKOU</a>
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a href="#works">Мои работы</a><a href="#contact">Контакты</a>
+      </nav>
+    </header>
+    <svg class="visual-filters" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="bubble-distortion" x="-12%" y="-12%" width="124%" height="124%">
+          <feTurbulence
+            type="fractalNoise"
+            baseFrequency="0.025"
+            numOctaves="1"
+            seed="8"
+            result="ripples"
+          ></feTurbulence>
+          <feDisplacementMap
+            in="SourceGraphic"
+            in2="ripples"
+            scale="6"
+            xChannelSelector="R"
+            yChannelSelector="G"
+          ></feDisplacementMap>
+        </filter>
+      </defs></svg
+    ><!-- Первый экран -->
+    <section class="hero">
+      <div class="hero-content">
+        <h1 class="hero-title blur-reveal">
+          <span>Книги, дизайн, рок - н - ро</span><span class="hero-title-edge">лллллл</span
+          ><span class="hero-title-overflow">лллллллллл</span>
+        </h1>
+        <p class="hero-subtitle blur-reveal-delay">
+          Графический дизайнер из Минска. Занимаюсь<br />разработкой печатных изданий, инфографики для<br />социальных
+          медиа и дизайном айдентики.
+        </p>
+        <a href="#works" class="btn-primary blur-reveal-delay" id="scrollToWorks">Мои работы</a>
+      </div>
+    </section>
+    <div class="blue-bar-top"></div>
+    <!-- Обо мне -->
+    <section class="about" id="about">
+      <div class="about-container">
+        <div class="about-left">
+          <h2 class="section-heading">Обо мне</h2>
+          <div class="about-photo-wrapper">
+            <img
+              src="assets/images/portrait-400.webp"
+              alt="Vasil Laikou"
+              loading="lazy"
+              decoding="async"
+              width="400"
+              height="600"
+              class="about-photo"
+            />
+          </div>
+        </div>
+        <div class="about-right">
+          <p class="about-text">
+            Я - Василий Лайков, занимаюсь графическим дизайном в области
+            <span class="about-text-highlight">айдентики, печатной продукции и инфографики</span>. 6 лет опыта
+            в граф дизайне, 3 года в коммерческих проектах. Высшее образование по специальности "Графический
+            дизайн". Работаю в Adobe Suite, Figma, Blender. Погружен в современные дизайн тенденции, но также
+            ищу новые решения в разных медиумах.
+          </p>
+        </div>
+      </div>
+    </section>
+    <div class="blue-bar-bottom"></div>
+    <!-- Карточки работ -->
+    <section class="works" id="works">
+      <div class="works-header">
+        <h2 class="works-title">Мои работы</h2>
+        <p class="works-subtitle">
+          Здесь вы можете ознакомиться с моими проектами, в ряд которых входят книжные верстки, дизайн
+          обложек, айдентики и инфографики. Приятного просмотра!
+        </p>
+      </div>
+      <div class="works-list">
+        <a href="./case1.html" class="work-item" id="case-1"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case1prev-640.webp"
+              srcset="
+                assets/images/case1prev-320.webp                  320w,
+                assets/images/case1prev-480-BGxTdR_p_ZK77rT.webp  480w,
+                assets/images/case1prev-640.webp                  640w,
+                assets/images/case1prev-960.webp                  960w,
+                assets/images/case1prev-1280.webp                1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="441"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Издательство &quot;Четыре четверти&quot; | Обложки</h3>
+            <div class="work-lang-block">
+              <p>Некоторые из моих работ для минского издательства &quot;Четыре четверти&quot;</p>
+            </div>
+          </div></a
+        ><a href="./case2.html" class="work-item" id="case-2"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case2prev-640.webp"
+              srcset="
+                assets/images/case2prev-320.webp                   320w,
+                assets/images/case2prev-480-Bs64ixw0_Z1n7Xj1.webp  480w,
+                assets/images/case2prev-640.webp                   640w,
+                assets/images/case2prev-960.webp                   960w,
+                assets/images/case2prev-1280.webp                 1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="463"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Центр творчества детей и молодежи | Айдентика</h3>
+            <div class="work-lang-block">
+              <p>Центр дополнительного образования и объединений по интересам для молодежи</p>
+            </div>
+          </div></a
+        ><a href="./case3.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case3prev-640.webp"
+              srcset="
+                assets/images/case3prev-320.webp   320w,
+                assets/images/case3prev-480.webp   480w,
+                assets/images/case3prev-640.webp   640w,
+                assets/images/case3prev-960.webp   960w,
+                assets/images/case3prev-1280.webp 1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="427"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Poetinis Druskininkų ruduo | Айдентика</h3>
+            <div class="work-lang-block">
+              <p>
+                Международный литературный фестиваль, который ежегодно проводится в литовском городе
+                Друскининкай
+              </p>
+            </div>
+          </div></a
+        ><a href="./case4.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case4prev-640.webp"
+              srcset="
+                assets/images/case4prev-320.webp                  320w,
+                assets/images/case4prev-480.webp                  480w,
+                assets/images/case4prev-640.webp                  640w,
+                assets/images/case4prev-960.webp                  960w,
+                assets/images/case4prev-1168-DHHNzg2G_e4IG5.webp 1168w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="441"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Bookpoint cafe | Айдентика</h3>
+            <div class="work-lang-block">
+              <p>Кафе с обширной библиотекой, в котором действует буккроссинг</p>
+            </div>
+          </div></a
+        ><a href="./case5.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/5-0-640.webp"
+              srcset="
+                assets/images/5-0-320.webp   320w,
+                assets/images/5-0-480.webp   480w,
+                assets/images/5-0-640.webp   640w,
+                assets/images/5-0-960.webp   960w,
+                assets/images/5-0-1280.webp 1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="596"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Цвет граната | Верстка, обложки</h3>
+            <div class="work-lang-block">
+              <p>Книга к 100-летию со дня рождения армянского режиссера Сергея Параджанова</p>
+            </div>
+          </div></a
+        ><a href="./case6.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case6prev-640.webp"
+              srcset="
+                assets/images/case6prev-320.webp                   320w,
+                assets/images/case6prev-480-77ZdN17v_Z20uJLC.webp  480w,
+                assets/images/case6prev-640.webp                   640w,
+                assets/images/case6prev-960.webp                   960w,
+                assets/images/case6prev-1280.webp                 1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="640"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Пикник на обочине лечного пути | Верстка</h3>
+            <div class="work-lang-block"><p>Авторский альбом пейзажной фотографии</p></div>
+          </div></a
+        ><a href="./case7.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case7prev-640.webp"
+              srcset="
+                assets/images/case7prev-320.webp   320w,
+                assets/images/case7prev-480.webp   480w,
+                assets/images/case7prev-640.webp   640w,
+                assets/images/case7prev-960.webp   960w,
+                assets/images/case7prev-1280.webp 1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="441"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Let&#39;s trash the Sun | Айдентика</h3>
+            <div class="work-lang-block">
+              <p>Проект, направленный на распространение шуточного аналогового способа утилизации отходов</p>
+            </div>
+          </div></a
+        ><a href="./case8.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case8prev-640.webp"
+              srcset="
+                assets/images/case8prev-320.webp                  320w,
+                assets/images/case8prev-480-BG4tee0I_Z1LsrY.webp  480w,
+                assets/images/case8prev-640.webp                  640w,
+                assets/images/case8prev-960.webp                  960w,
+                assets/images/case8prev-1280.webp                1280w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="452"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Знайсці сваё сонца | Верстка, обложки</h3>
+            <div class="work-lang-block">
+              <p>
+                Литературный сборник поэтов и прозаиков, участников литературного объединения
+                &quot;Октава&quot;
+              </p>
+            </div>
+          </div></a
+        ><a href="./case9.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/case9prev-640.webp"
+              srcset="
+                assets/images/case9prev-320.webp                 320w,
+                assets/images/case9prev-480-B0UTUUrJ_ZbDARV.webp 480w,
+                assets/images/case9prev-640.webp                 640w,
+                assets/images/case9prev-896.webp                 896w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="857"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Užupio constitution | Верстка, обложки</h3>
+            <div class="work-lang-block"><p>Иллюстрированное издание конституции Республики Ужупис</p></div>
+          </div></a
+        ><a href="./case10.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/10_1-640.webp"
+              srcset="
+                assets/images/10_1-320.webp                  320w,
+                assets/images/10_1-480.webp                  480w,
+                assets/images/10_1-640.webp                  640w,
+                assets/images/10_1-896-iCmchxU2_Z1vEwBD.webp 896w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="856"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Илиада | Верстка, обложки</h3>
+            <div class="work-lang-block">
+              <p>Экспериментальное издание фрагмента из гомеровской Илиады на основе фестского диска</p>
+            </div>
+          </div></a
+        ><a href="./case11.html" class="work-item"
+          ><div class="work-image-box">
+            <img
+              src="assets/images/11_2-copy-640.webp"
+              srcset="
+                assets/images/11_2-copy-320.webp 320w,
+                assets/images/11_2-copy-480.webp 480w,
+                assets/images/11_2-copy-640.webp 640w,
+                assets/images/11_2-copy-896.webp 896w
+              "
+              alt
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              decoding="async"
+              width="640"
+              height="546"
+              class="work-img"
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">Белая рака | Верстка, обложки</h3>
+            <div class="work-lang-block"><p>Поэтический сборник минского поэта Алеся Стружко</p></div>
+          </div></a
+        >
+      </div>
+    </section>
+    <!-- Контакты -->
+    <footer class="contact-section" id="contact">
+      <div class="contact-inner">
+        <h2 class="contact-heading">Мои контакты</h2>
+        <div class="contact-grid">
+          <div class="contact-details">
+            <h3>LAIKOU</h3>
+            <address>
+              <a href="tel:+375259107364">+375 25 910 73 64</a><a href="tel:+37062132695">+370 621 32 695</a
+              ><a class="contact-email" href="mailto:vasillaikou5@gmail.com">vasillaikou5@gmail.com</a>
+            </address>
+          </div>
+          <form
+            class="contact-form"
+            id="contact-form"
+            action="mailto:vasillaikou5@gmail.com"
+            method="post"
+            enctype="text/plain"
+          >
+            <h3>Оставьте почту, и я свяжусь с Вами</h3>
+            <label for="contact-email">Email *</label
+            ><input id="contact-email" name="email" type="email" autocomplete="email" required /><button
+              type="submit"
+            >
+              Отправить
+            </button>
+          </form>
+        </div>
+        <div class="contact-footer">
+          <div class="contact-socials">
+            <a href="https://t.me/BasilLaykov" aria-label="Telegram" title="Telegram"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M21.8 3.2 18.5 20c-.25 1.2-.92 1.48-1.87.92l-5.17-3.81-2.5 2.4c-.28.28-.52.52-1.07.52l.38-5.27 9.59-8.67c.42-.38-.09-.59-.65-.21L5.35 13.26.23 11.66c-1.11-.35-1.13-1.11.23-1.62L20.49 2.4c.92-.34 1.73.22 1.31.8Z"
+                ></path></svg></a
+            ><a href="https://www.linkedin.com/in/vasil-laikou/" aria-label="LinkedIn" title="LinkedIn"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.23 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0h.01Z"
+                ></path></svg></a
+            ><a href="https://www.behance.net/vasillaikou1" aria-label="Behance" title="Behance"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <text
+                  x="1"
+                  y="19"
+                  font-family="Arial, sans-serif"
+                  font-size="18"
+                  font-weight="700"
+                  letter-spacing="-1"
+                >
+                  Be
+                </text>
+              </svg></a
+            ><a href="https://www.instagram.com/vasiliy_lajkou" aria-label="Instagram" title="Instagram"
+              ><svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 2A3.5 3.5 0 0 0 4 7.5v9A3.5 3.5 0 0 0 7.5 20h9a3.5 3.5 0 0 0 3.5-3.5v-9A3.5 3.5 0 0 0 16.5 4h-9Zm4.5 3a5 5 0 1 1 0 10 5 5 0 0 1 0-10Zm0 2a3 3 0 1 0 0 6 3 3 0 0 0 0-6Zm5.25-3.5a1.25 1.25 0 1 1 0 2.5 1.25 1.25 0 0 1 0-2.5Z"
+                ></path></svg
+            ></a>
+          </div>
+          <p>© 2026 by LAIKOU</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

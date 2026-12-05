@@ -1,0 +1,61 @@
+{
+  "order": 3,
+  "title": "Poetinis Druskininkų ruduo",
+  "titleLanguage": "lt",
+  "kind": "Айдентика",
+  "date": "Июнь 2025",
+  "preview": "../../assets/projects/case3prev.jpg",
+  "paragraphs": [
+    "\"Poetinis Druskininkų ruduo\" - это ежегодный национальный литературный фестиваль, который проходит в Вильнюсе и Друскининскай. Я разработал логотип для фестиваля, нашел фирменные элементы, которые использовал для создания печатной продукции, мерча и лендинга сайта."
+  ],
+  "gallery": [
+    {
+      "image": "../../assets/projects/case3prev.jpg",
+      "alt": "Афиши поэтического фестиваля с фиолетовой и зелёной типографикой",
+      "wide": true
+    },
+    {
+      "image": "../../assets/projects/3_7.png",
+      "alt": "Логотип фестиваля с фиолетовым геометрическим знаком",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_1.jpg",
+      "alt": "Тёмная афиша Poetry Evening с фиолетовым текстом",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_2.jpg",
+      "alt": "Светлая афиша с портретом Винцаса Кудирки",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_3.jpg",
+      "alt": "Два печатных образца с разноцветными точками",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_4.jpg",
+      "alt": "Полосы фестивальной полиграфии с QR-кодами",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_5.jpg",
+      "alt": "Две белые фестивальные футболки с разными принтами",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_6.jpg",
+      "alt": "Фестивальный зал с фирменной графикой на экране",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/3_8.jpg",
+      "alt": "Макет сайта фестиваля с чёрными, зелёными и белыми блоками",
+      "wide": false
+    }
+  ],
+  "pageTitle": "Poetinis Druskininkų ruduo",
+  "cardTitle": "Poetinis Druskininkų ruduo | Айдентика",
+  "cardDescription": "Международный литературный фестиваль, который ежегодно проводится в литовском городе Друскининкай"
+}

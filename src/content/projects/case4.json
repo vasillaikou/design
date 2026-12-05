@@ -1,0 +1,51 @@
+{
+  "order": 4,
+  "title": "BookPoint cafe",
+  "titleLanguage": "en",
+  "kind": "Айдентика",
+  "date": "Июнь 2024",
+  "preview": "../../assets/projects/case4prev.jpg",
+  "paragraphs": [
+    "\"BookPoint cafe\" - это bookcrossing кафе, созданное, чтобы дать людям возможность не только пить вкусный кофе, но также бесплатно находить новые книги для прочтения или же давать старым книгам вторую жизнь. Был разработан логотип, перечень печатной продукции, лендинг сайта и стикерпак."
+  ],
+  "gallery": [
+    {
+      "image": "../../assets/projects/case4prev.jpg",
+      "alt": "Бумажные стаканы BookPoint с логотипом и цветными паттернами",
+      "wide": true
+    },
+    {
+      "image": "../../assets/projects/4_1.jpg",
+      "alt": "Плакат акции BookPoint в интерьере кафе",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/4_2.jpg",
+      "alt": "Меню кафе с крупным заголовком и цветными акцентами",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/4_3.jpg",
+      "alt": "Белый пакет BookPoint с цветным знаком",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/4_4.jpg",
+      "alt": "Посетитель с фирменным стаканом у окна кафе",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/4_5.jpg",
+      "alt": "Вывеска BookPoint на светлом фасаде",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/4_6.png",
+      "alt": "Макет профиля BookPoint в Instagram на экране телефона",
+      "wide": false
+    }
+  ],
+  "pageTitle": "BookPoint cafe",
+  "cardTitle": "Bookpoint cafe | Айдентика",
+  "cardDescription": "Кафе с обширной библиотекой, в котором действует буккроссинг"
+}

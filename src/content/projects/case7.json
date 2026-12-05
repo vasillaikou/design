@@ -1,0 +1,66 @@
+{
+  "order": 7,
+  "title": "Let's trash the Sun",
+  "titleLanguage": "en",
+  "kind": "Айдентика",
+  "date": "Июль 2025",
+  "preview": "../../assets/projects/case7prev.png",
+  "paragraphs": [
+    "\"Let's trash the Sun\" - проект, продуктом которого является фирменный стиль и ряд печатной продукции. Суть проекта - привлечь население Земли к утилизации отходов путем отправки мусора на Солнце, где всё будет сожжено. Проект шуточный и не несет агитационных целей."
+  ],
+  "gallery": [
+    {
+      "image": "../../assets/projects/case7prev.png",
+      "alt": "Билборд Let’s Trash the Sun с жёлтым контейнером и QR-кодом",
+      "wide": true
+    },
+    {
+      "image": "../../assets/projects/7_1.png",
+      "alt": "Вертикальная афиша с жёлтым солнцем и чёрными лучами",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_2.png",
+      "alt": "Плакат с жёлтым мусорным контейнером и названием проекта",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_3.png",
+      "alt": "Горизонтальная афиша с солнцем, названием и коротким текстом",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_4.png",
+      "alt": "Объявление с логотипом проекта и QR-кодом",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_5.png",
+      "alt": "Фестивальный баннер с жёлтым солнцем на фасаде здания",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_6.png",
+      "alt": "Уличный плакат Let’s Trash the Sun в рекламной стойке",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_7.png",
+      "alt": "Печатные материалы с жёлтыми, синими и чёрными элементами",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_8.png",
+      "alt": "Газетный макет с материалом о проекте",
+      "wide": false
+    },
+    {
+      "image": "../../assets/projects/7_9.png",
+      "alt": "Светлая футболка с жёлтым солнцем и чёрным названием",
+      "wide": false
+    }
+  ],
+  "pageTitle": "Let's trash the Sun",
+  "cardTitle": "Let's trash the Sun | Айдентика",
+  "cardDescription": "Проект, направленный на распространение шуточного аналогового способа утилизации отходов"
+}

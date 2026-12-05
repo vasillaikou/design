@@ -1,0 +1,95 @@
+---
+import { Image } from 'astro:assets';
+import Site from '../layouts/Site.astro';
+import portrait from '../assets/portrait.jpg';
+import { getProjects, projectPath } from '../projects';
+
+const projects = await getProjects();
+---
+<Site
+  title="LAI KOU — Graphic Designer"
+  description="Портфолио Василия Лайкова. Книжный дизайн, обложки, айдентика и инфографика."
+  socialImage={projects[0]?.data.preview}
+  home
+>
+  <svg class="visual-filters" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="bubble-distortion" x="-12%" y="-12%" width="124%" height="124%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.025" numOctaves="1" seed="8" result="ripples">
+        </feTurbulence>
+        <feDisplacementMap in="SourceGraphic" in2="ripples" scale="6" xChannelSelector="R" yChannelSelector="G">
+        </feDisplacementMap>
+      </filter>
+    </defs>
+  </svg>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1 class="hero-title blur-reveal"><span>Книги, дизайн, рок - н - ро</span><span class="hero-title-edge">лллллл</span><span class="hero-title-overflow">лллллллллл</span></h1>
+      <p class="hero-subtitle blur-reveal-delay">
+        Графический дизайнер из Минска. Занимаюсь<br>
+        разработкой печатных изданий, инфографики для<br>
+        социальных медиа и дизайном айдентики.
+      </p>
+      <a href="#works" class="btn-primary blur-reveal-delay" id="scrollToWorks">Мои работы</a>
+    </div>
+  </section>
+
+  <div class="blue-bar-top"></div>
+
+  <section class="about" id="about">
+    <div class="about-container">
+      <div class="about-left">
+        <h2 class="section-heading">Обо мне</h2>
+        <div class="about-photo-wrapper">
+
+          <Image src={portrait} width={Math.min(portrait.width, 400)} alt="Vasil Laikou" class="about-photo" format="webp" />
+        </div>
+      </div>
+
+      <div class="about-right">
+        <p class="about-text">
+          Я - Василий Лайков, занимаюсь графическим дизайном в области <span class="about-text-highlight">айдентики, печатной продукции и инфографики</span>.
+          6 лет опыта в граф дизайне, 3 года в коммерческих проектах. Высшее образование по специальности "Графический дизайн".
+          Работаю в Adobe Suite, Figma, Blender. Погружен в современные дизайн тенденции, но также ищу новые решения в разных медиумах.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="blue-bar-bottom"></div>
+
+  <section class="works" id="works">
+    <div class="works-header">
+      <h2 class="works-title">Мои работы</h2>
+      <p class="works-subtitle">
+        Здесь вы можете ознакомиться с моими проектами, в ряд которых входят
+        книжные верстки, дизайн обложек, айдентики и инфографики. Приятного просмотра!
+      </p>
+    </div>
+
+    <div class="works-list">
+      {projects.map(({ id, data }) => (
+        <a href={projectPath(id)} class="work-item" id={data.cardAnchor}>
+          <div class="work-image-box">
+            <Image
+              src={data.preview}
+              alt=""
+              class="work-img"
+              width={Math.min(data.preview.width, 640)}
+              widths={[320, 480, 640, 960, 1280]}
+              sizes="(max-width: 960px) 50vw, 42vw"
+              loading="lazy"
+              format="webp"
+              quality={83}
+            />
+          </div>
+          <div class="work-info">
+            <h3 class="work-item-title">{data.cardTitle}</h3>
+            <div class="work-lang-block"><p>{data.cardDescription}</p></div>
+          </div>
+        </a>
+      ))}
+    </div>
+  </section>
+</Site>
