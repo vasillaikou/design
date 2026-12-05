@@ -70,25 +70,27 @@ const projects = await getProjects();
 
     <div class="works-list">
       {projects.map(({ id, data }) => (
-        <a href={projectPath(id)} class="work-item" id={data.cardAnchor}>
-          <div class="work-image-box">
-            <Image
-              src={data.preview}
-              alt=""
-              class="work-img"
-              width={Math.min(data.preview.width, 640)}
-              widths={[192, 320, 480, 640, 960, 1280]}
-              sizes="(max-width: 960px) 45vw, 24.3vw"
-              loading="lazy"
-              format="webp"
-              quality={76}
-            />
-          </div>
-          <div class="work-info">
-            <h3 class="work-item-title">{data.cardTitle}</h3>
-            <div class="work-lang-block"><p>{data.cardDescription}</p></div>
-          </div>
-        </a>
+        <div class="work-slot" id={data.cardAnchor}>
+          <a href={projectPath(id)} class="work-item">
+            <div class="work-image-box">
+              <Image
+                src={data.preview}
+                alt=""
+                class="work-img"
+                width={Math.min(data.preview.width, 640)}
+                widths={[192, 320, 480, 640, 960, 1280]}
+                sizes="(max-width: 767px) and (orientation: portrait) 54vw, (max-width: 960px) 45vw, 24.3vw"
+                loading="lazy"
+                format="webp"
+                quality={76}
+              />
+            </div>
+            <div class="work-info">
+              <h3 class="work-item-title">{data.cardTitle}</h3>
+              <div class="work-lang-block"><p>{data.cardDescription}</p></div>
+            </div>
+          </a>
+        </div>
       ))}
     </div>
   </section>

@@ -41,23 +41,46 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  const workItems = document.querySelectorAll('.work-item');
-  const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const workItems = [...document.querySelectorAll<HTMLElement>('.work-slot > .work-item')];
+  if (workItems.length) {
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    let frame = 0;
 
-  if ('IntersectionObserver' in window && !prefersReducedMotion) {
-    const workItemObserver = new IntersectionObserver((entries, observer) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          observer.unobserve(entry.target);
-        }
+    const updateWorkPositions = () => {
+      frame = 0;
+      if (reducedMotion.matches) return;
+
+      const viewportWidth = document.documentElement.clientWidth;
+      const viewportHeight = window.innerHeight;
+      const offsets = workItems.map(item => {
+        // Измеряем неподвижный ряд, чтобы сдвиг карточки не влиял на прогресс.
+        const row = item.parentElement!.getBoundingClientRect();
+        const width = item.offsetWidth;
+        const left = row.left + item.offsetLeft;
+        const fromLeft = left + width / 2 <= viewportWidth / 2;
+        const leftEdge = -left - width;
+        const rightEdge = viewportWidth - left;
+        const start = fromLeft ? leftEdge : rightEdge;
+        const end = fromLeft ? rightEdge : leftEdge;
+        const progress = Math.min(1, Math.max(0, 1 - row.top / viewportHeight));
+
+        return start + (end - start) * progress;
       });
-    }, { threshold: 0.15 });
 
-    workItems.forEach(item => {
-      item.classList.add('scroll-reveal');
-      workItemObserver.observe(item);
-    });
+      workItems.forEach((item, index) => {
+        item.style.setProperty('--work-offset', `${offsets[index]}px`);
+      });
+    };
+
+    const scheduleWorkPositions = () => {
+      if (!frame && !reducedMotion.matches) frame = requestAnimationFrame(updateWorkPositions);
+    };
+
+    window.addEventListener('scroll', scheduleWorkPositions, { passive: true });
+    window.addEventListener('resize', scheduleWorkPositions);
+    window.addEventListener('pageshow', scheduleWorkPositions);
+    reducedMotion.addEventListener('change', scheduleWorkPositions);
+    updateWorkPositions();
   }
 
   const contactForm = document.querySelector('#contact-form');
