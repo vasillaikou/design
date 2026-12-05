@@ -44,11 +44,13 @@ document.addEventListener('DOMContentLoaded', () => {
   const workItems = [...document.querySelectorAll<HTMLElement>('.work-slot > .work-item')];
   if (workItems.length) {
     const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    const desktopLandscape = window.matchMedia('(width > 960px) and (orientation: landscape)');
+    let revealObserver: IntersectionObserver | undefined;
     let frame = 0;
 
     const updateWorkPositions = () => {
       frame = 0;
-      if (reducedMotion.matches) return;
+      if (reducedMotion.matches || desktopLandscape.matches) return;
 
       const viewportWidth = document.documentElement.clientWidth;
       const viewportHeight = window.innerHeight;
@@ -73,14 +75,40 @@ document.addEventListener('DOMContentLoaded', () => {
     };
 
     const scheduleWorkPositions = () => {
-      if (!frame && !reducedMotion.matches) frame = requestAnimationFrame(updateWorkPositions);
+      if (!frame && !reducedMotion.matches && !desktopLandscape.matches) {
+        frame = requestAnimationFrame(updateWorkPositions);
+      }
+    };
+
+    const updateWorkAnimation = () => {
+      revealObserver?.disconnect();
+      revealObserver = undefined;
+
+      if (desktopLandscape.matches && !reducedMotion.matches && 'IntersectionObserver' in window) {
+        revealObserver = new IntersectionObserver((entries, observer) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.15 });
+      }
+
+      workItems.forEach(item => {
+        item.classList.toggle('scroll-reveal', Boolean(revealObserver));
+        if (!item.classList.contains('is-visible')) revealObserver?.observe(item);
+      });
+
+      if (!frame) updateWorkPositions();
     };
 
     window.addEventListener('scroll', scheduleWorkPositions, { passive: true });
     window.addEventListener('resize', scheduleWorkPositions);
     window.addEventListener('pageshow', scheduleWorkPositions);
-    reducedMotion.addEventListener('change', scheduleWorkPositions);
-    updateWorkPositions();
+    reducedMotion.addEventListener('change', updateWorkAnimation);
+    desktopLandscape.addEventListener('change', updateWorkAnimation);
+    updateWorkAnimation();
   }
 
   const contactForm = document.querySelector('#contact-form');

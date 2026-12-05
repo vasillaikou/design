@@ -602,8 +602,21 @@ a {
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .work-item:not(:focus-visible) {
-    transform: translateX(var(--work-offset, 0px));
+  @media (width <= 960px), (orientation: portrait) {
+    .work-item:not(:focus-visible) {
+      transform: translateX(var(--work-offset, 0px));
+    }
+  }
+
+  @media (width > 960px) and (orientation: landscape) {
+    .work-item.scroll-reveal {
+      transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .work-item.scroll-reveal:not(.is-visible, :focus-visible) {
+      opacity: 0;
+      transform: translateY(28px);
+    }
   }
 }
 
